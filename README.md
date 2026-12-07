@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0119-pascals-triangle-ii](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0119-pascals-triangle-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0078-subsets) |
 | [0222-count-complete-tree-nodes](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0222-count-complete-tree-nodes) |
 ## Quicksort
 |  |
@@ -272,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0075-sort-colors) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
