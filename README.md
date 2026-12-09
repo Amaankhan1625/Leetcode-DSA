@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0119-pascals-triangle-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0131-palindrome-partitioning](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0198-house-robber) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0014-longest-common-prefix) |
+| [0131-palindrome-partitioning](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0242-valid-anagram) |
@@ -278,4 +280,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0078-subsets) |
+| [0131-palindrome-partitioning](https://github.com/Amaankhan1625/Leetcode-DSA/tree/master/0131-palindrome-partitioning) |
 <!---LeetCode Topics End-->
